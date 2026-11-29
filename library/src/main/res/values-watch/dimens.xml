@@ -1,0 +1,21 @@
+<resources>
+    <!-- 圆形手表适配：减小边距和字体 -->
+    <dimen name="activity_horizontal_margin">8dp</dimen>
+    <dimen name="activity_vertical_margin">8dp</dimen>
+    <dimen name="navigation_drawer_width">200dp</dimen>
+    <dimen name="status_margin">2dp</dimen>
+    <dimen name="column_padding">1dp</dimen>
+    <dimen name="status_label_right_margin">2dp</dimen>
+    <dimen name="status_text_size">8sp</dimen>
+    <dimen name="sky_legend_text_size_large">8sp</dimen>
+    <dimen name="sky_legend_text_size_small">6sp</dimen>
+    <dimen name="sky_margin">2dp</dimen>
+    <dimen name="cn0_meter_width">120dp</dimen>
+    <dimen name="cn0_value_min_width">20dp</dimen>
+    <dimen name="min_column_width_small">5dp</dimen>
+    <dimen name="min_column_width_medium">24dp</dimen>
+    <dimen name="min_column_width_large">8dp</dimen>
+    <dimen name="button_margin">8dp</dimen>
+    <dimen name="map_card_outer_margin">4dp</dimen>
+    <dimen name="map_card_inner_margin">8dp</dimen>
+</resources>
